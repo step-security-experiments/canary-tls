@@ -14,7 +14,7 @@ jobs:
             iana.org:443
             wikipedia.org:443
             
-      - run: actions/checkout@v3
+      - uses: actions/checkout@v3
       - name: Request six HTTPS endpoints through fork-only shells
         shell: bash
         run: |
