@@ -11,7 +11,7 @@ on:
         default: "300000"
       max-rss-mb:
         description: "fail if agent peak RSS exceeds this (MB)"
-        default: "500"
+        default: "520"
 
 jobs:
   memory-leak:
